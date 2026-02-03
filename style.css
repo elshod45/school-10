@@ -1,0 +1,291 @@
+/* ОСНОВНЫЕ СТИЛИ */
+body {
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(to bottom, #f0f8ff, #e6f7ff);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ШАПКА */
+#header {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  border-radius: 0 0 20px 20px;
+  transition: transform 0.3s;
+}
+
+#header:hover {
+  transform: scale(1.02);
+}
+
+#header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#header p {
+  font-size: 20px;
+}
+
+/* Кнопка языка */
+#langSwitch button {
+  background-color: #fff;
+  color: #2575fc;
+  border: 2px solid #2575fc;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#langSwitch button:hover {
+  background-color: #2575fc;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* ОБЩИЕ БЛОКИ */
+div {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 900px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.3s,
+    background 0.3s;
+}
+
+div:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+/* Кнопки всех блоков */
+button {
+  background-color: #2575fc;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin: 5px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #6a11cb;
+  transform: scale(1.1);
+}
+
+/* input и textarea */
+input,
+textarea {
+  border: 2px solid #2575fc;
+  border-radius: 10px;
+  padding: 8px;
+  margin: 5px 0;
+  width: calc(100% - 22px);
+  transition: border 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #6a11cb;
+  outline: none;
+}
+
+/* Секции */
+#aboutSchool,
+#administration,
+#schedule,
+#subjects,
+#teachers,
+#rooms,
+#events,
+#achievements,
+#reviews,
+#registration,
+#classes,
+#studentAds,
+#parentAds,
+#food,
+#safety,
+#extra,
+#questions,
+#feedback,
+#contacts,
+#languages {
+  background: linear-gradient(135deg, #ffffff, #f0f0ff);
+}
+
+/* Заголовки блоков */
+h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #2575fc;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Футер */
+#footer {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Мелкая анимация при клике на блок */
+div:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Списки и текст */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+/* Минимальные отступы */
+p {
+  line-height: 1.6;
+}
+/* 1️⃣ Для экранов <=900px */
+@media (max-width: 900px) {
+  /* Все блоки становятся шириной 90% и центрируются */
+  #header,
+  #footer,
+  #aboutSchool,
+  #administration,
+  #schedule,
+  #subjects,
+  #languages,
+  #teachers,
+  #rooms,
+  #ads,
+  #studentsCount,
+  #marks,
+  #events,
+  #achievements,
+  #reviews,
+  #registration,
+  #classes,
+  #studentAds,
+  #parentAds,
+  #food,
+  #safety,
+  #extra,
+  #questions,
+  #feedback,
+  #contacts {
+    width: 90%;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* Кнопки теперь растягиваются до 80% и центрируются */
+  button {
+    width: 80%;
+    display: block;
+    margin: 10px auto;
+  }
+}
+
+/* 2️⃣ Для экранов <=600px */
+@media (max-width: 600px) {
+  /* Все блоки шириной 95% */
+  #header,
+  #footer,
+  #aboutSchool,
+  #administration,
+  #schedule,
+  #subjects,
+  #languages,
+  #teachers,
+  #rooms,
+  #ads,
+  #studentsCount,
+  #marks,
+  #events,
+  #achievements,
+  #reviews,
+  #registration,
+  #classes,
+  #studentAds,
+  #parentAds,
+  #food,
+  #safety,
+  #extra,
+  #questions,
+  #feedback,
+  #contacts {
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  /* Кнопки на всю ширину */
+  button {
+    width: 100%;
+  }
+
+  /* Формы растягиваются */
+  input,
+  textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* 3️⃣ Для экранов <=400px */
+@media (max-width: 400px) {
+  /* Все блоки на 100% ширины */
+  #header,
+  #footer,
+  #aboutSchool,
+  #administration,
+  #schedule,
+  #subjects,
+  #languages,
+  #teachers,
+  #rooms,
+  #ads,
+  #studentsCount,
+  #marks,
+  #events,
+  #achievements,
+  #reviews,
+  #registration,
+  #classes,
+  #studentAds,
+  #parentAds,
+  #food,
+  #safety,
+  #extra,
+  #questions,
+  #feedback,
+  #contacts {
+    width: 100%;
+    margin: 0;
+  }
+
+  /* Кнопки и поля ввода 100% */
+  button,
+  input,
+  textarea {
+    width: 100%;
+  }
+}

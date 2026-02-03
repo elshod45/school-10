@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Школа №10 — официальный сайт</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ШАПКА -->
+    <div id="header">
+      <!-- ЯЗЫК -->
+      <div id="langSwitch" style="text-align: center; margin: 10px">
+        <button onclick="changeLang()">Сменить язык</button>
+        <p id="currentLang">UZ</p>
+      </div>
+
+      <h1>Муниципальная школа №10</h1>
+      <p>Официальный информационный сайт</p>
+    </div>
+
+    <!-- ОБЩАЯ ИНФОРМАЦИЯ -->
+    <div id="aboutSchool">
+      <h2>О школе</h2>
+      <p>Школа №10 — это современное образовательное учреждение.</p>
+      <p>Мы обучаем учеников с 1 по 11 класс.</p>
+      <p>Наша цель — качественное и доступное образование.</p>
+    </div>
+
+    <!-- АДМИНИСТРАЦИЯ -->
+    <div id="administration">
+      <h2>Администрация школы</h2>
+
+      <div class="adminBlock">
+        <h3>Директор</h3>
+        <p>ФИО: Иванов Иван Иванович</p>
+        <p>Стаж: 20 лет</p>
+      </div>
+
+      <div class="adminBlock">
+        <h3>Заместитель директора</h3>
+        <p>ФИО: Петрова Анна Сергеевна</p>
+        <p>Стаж: 15 лет</p>
+      </div>
+
+      <div class="adminBlock">
+        <h3>Завуч</h3>
+        <p>ФИО: Сидоров Алексей Петрович</p>
+        <p>Стаж: 10 лет</p>
+      </div>
+    </div>
+
+    <!-- РАСПИСАНИЕ -->
+    <div id="schedule">
+      <h2>Расписание уроков</h2>
+
+      <div class="day">
+        <h3>Понедельник</h3>
+        <p>1. Математика</p>
+        <p>2. Русский язык</p>
+        <p>3. История</p>
+        <p>4. Физкультура</p>
+      </div>
+
+      <div class="day">
+        <h3>Вторник</h3>
+        <p>1. Литература</p>
+        <p>2. Английский язык</p>
+        <p>3. Биология</p>
+        <p>4. География</p>
+      </div>
+
+      <div class="day">
+        <h3>Среда</h3>
+        <p>1. Алгебра</p>
+        <p>2. Геометрия</p>
+        <p>3. Физика</p>
+        <p>4. Информатика</p>
+      </div>
+    </div>
+
+    <!-- ПРЕДМЕТЫ -->
+    <div id="subjects">
+      <h2>Школьные предметы</h2>
+
+      <button onclick="showSubject('math')">Математика</button>
+      <button onclick="showSubject('rus')">Русский язык</button>
+      <button onclick="showSubject('it')">Информатика</button>
+
+      <p id="subjectInfo">Выберите предмет</p>
+    </div>
+    <!-- ЯЗЫКИ -->
+    <div id="languages">
+      <h2>Иностранные языки</h2>
+
+      <button onclick="showLanguage('english')">Английский</button>
+      <button onclick="showLanguage('german')">Немецкий</button>
+      <button onclick="showLanguage('french')">Французский</button>
+      <button onclick="showLanguage('chinese')">Китайский</button>
+
+      <p id="languageInfo">Выберите язык</p>
+    </div>
+
+    <!-- УЧИТЕЛЯ -->
+    <div id="teachers">
+      <h2>Учительский состав</h2>
+
+      <div class="teacher">
+        <p>Математика — Смирнова О.В.</p>
+        <p>Категория: высшая</p>
+      </div>
+
+      <div class="teacher">
+        <p>Русский язык — Кузнецова Н.А.</p>
+        <p>Категория: первая</p>
+      </div>
+
+      <div class="teacher">
+        <p>Информатика — Орлов Д.С.</p>
+        <p>Категория: высшая</p>
+      </div>
+
+      <div class="teacher">
+        <p>Физика — Морозов И.В.</p>
+        <p>Категория: первая</p>
+      </div>
+    </div>
+
+    <!-- КАБИНЕТЫ -->
+    <div id="rooms">
+      <h2>Учебные кабинеты</h2>
+
+      <p>Кабинет 101 — Математика</p>
+      <p>Кабинет 102 — Русский язык</p>
+      <p>Кабинет 103 — Информатика</p>
+      <p>Кабинет 104 — Физика</p>
+      <p>Кабинет 105 — Биология</p>
+    </div>
+
+    <!-- ОБЪЯВЛЕНИЯ -->
+    <div id="ads">
+      <h2>Объявления</h2>
+
+      <div class="ad">
+        <p>Собрание родителей — 15 марта</p>
+      </div>
+
+      <div class="ad">
+        <p>Олимпиада по математике — 20 марта</p>
+      </div>
+
+      <div class="ad">
+        <p>Весенние каникулы с 25 марта</p>
+      </div>
+    </div>
+
+    <!-- СЧЁТЧИК УЧЕНИКОВ -->
+    <div id="studentsCount">
+      <h2>Количество учеников</h2>
+      <p id="countValue">0</p>
+      <button onclick="addStudent()">Добавить</button>
+      <button onclick="removeStudent()">Убрать</button>
+    </div>
+
+    <!-- ПРОВЕРКА ОЦЕНКИ -->
+    <div id="marks">
+      <h2>Проверка оценки</h2>
+      <input id="markInput" type="number" />
+      <button onclick="checkMark()">Проверить</button>
+      <p id="markResult"></p>
+    </div>
+    <!-- СОБЫТИЯ ШКОЛЫ -->
+    <div id="events">
+      <h2>События школы</h2>
+
+      <div class="event">
+        <h3>День знаний</h3>
+        <p>Торжественная линейка 1 сентября</p>
+        <p>Участвуют все классы</p>
+      </div>
+
+      <div class="event">
+        <h3>Неделя науки</h3>
+        <p>Открытые уроки и конкурсы</p>
+        <p>Проходит в апреле</p>
+      </div>
+
+      <div class="event">
+        <h3>Спортивный день</h3>
+        <p>Соревнования между классами</p>
+        <p>Стадион школы</p>
+      </div>
+    </div>
+
+    <!-- ДОСТИЖЕНИЯ -->
+    <div id="achievements">
+      <h2>Достижения школы</h2>
+
+      <ul>
+        <li>Победы в городских олимпиадах</li>
+        <li>Высокие результаты ЕГЭ</li>
+        <li>Участие в региональных конкурсах</li>
+        <li>Спортивные награды</li>
+      </ul>
+    </div>
+
+    <!-- ОТЗЫВЫ -->
+    <div id="reviews">
+      <h2>Отзывы</h2>
+
+      <div class="review">
+        <p>Отзыв родителя:</p>
+        <p>Хорошая школа, сильные учителя.</p>
+      </div>
+
+      <div class="review">
+        <p>Отзыв ученика:</p>
+        <p>Интересные уроки и мероприятия.</p>
+      </div>
+
+      <div class="review">
+        <p>Отзыв выпускника:</p>
+        <p>Школа дала хорошие знания.</p>
+      </div>
+    </div>
+
+    <!-- ФОРМА ЗАПИСИ -->
+    <div id="registration">
+      <h2>Запись в школу</h2>
+
+      <p>Введите данные ученика:</p>
+
+      <input id="regName" type="text" placeholder="Имя" />
+      <input id="regClass" type="text" placeholder="Класс" />
+      <input id="regPhone" type="text" placeholder="Телефон" />
+
+      <button onclick="registerStudent()">Отправить</button>
+
+      <p id="regMessage"></p>
+    </div>
+
+    <!-- ВЫБОР КЛАССА -->
+    <div id="classes">
+      <h2>Классы</h2>
+
+      <button onclick="selectClass(1)">1 класс</button>
+      <button onclick="selectClass(5)">5 класс</button>
+      <button onclick="selectClass(9)">9 класс</button>
+      <button onclick="selectClass(11)">11 класс</button>
+
+      <p id="classInfo">Класс не выбран</p>
+    </div>
+
+    <!-- ОБЪЯВЛЕНИЯ ДЛЯ УЧЕНИКОВ -->
+    <div id="studentAds">
+      <h2>Объявления для учеников</h2>
+
+      <p>Принести тетради</p>
+      <p>Подготовиться к контрольной</p>
+      <p>Сдать учебники</p>
+    </div>
+
+    <!-- ОБЪЯВЛЕНИЯ ДЛЯ РОДИТЕЛЕЙ -->
+    <div id="parentAds">
+      <h2>Объявления для родителей</h2>
+
+      <p>Родительское собрание</p>
+      <p>Оплата питания</p>
+      <p>Медицинские справки</p>
+    </div>
+
+    <!-- ПИТАНИЕ -->
+    <div id="food">
+      <h2>Школьное питание</h2>
+
+      <p>Завтрак: каша, чай</p>
+      <p>Обед: суп, второе, компот</p>
+      <p>Полдник: булочка, сок</p>
+    </div>
+
+    <!-- БЕЗОПАСНОСТЬ -->
+    <div id="safety">
+      <h2>Безопасность</h2>
+
+      <p>Охрана школы</p>
+      <p>Видеонаблюдение</p>
+      <p>Пропускной режим</p>
+    </div>
+
+    <!-- ДОПОЛНИТЕЛЬНОЕ ОБРАЗОВАНИЕ -->
+    <div id="extra">
+      <h2>Дополнительное образование</h2>
+
+      <p>Кружок программирования</p>
+      <p>Спортивные секции</p>
+      <p>Творческие студии</p>
+    </div>
+
+    <!-- ВОПРОСЫ -->
+    <div id="questions">
+      <h2>Частые вопросы</h2>
+
+      <p>Во сколько начинаются уроки?</p>
+      <p>Со скольки лет принимают?</p>
+      <p>Есть ли продлёнка?</p>
+    </div>
+
+    <!-- ОБРАТНАЯ СВЯЗЬ -->
+    <div id="feedback">
+      <h2>Обратная связь</h2>
+
+      <textarea id="feedbackText"></textarea>
+      <button onclick="sendFeedback()">Отправить</button>
+
+      <p id="feedbackResult"></p>
+    </div>
+
+    <!-- КОНТАКТЫ -->
+    <div id="contacts">
+      <h2>Контакты</h2>
+
+      <p>Адрес: город, улица, дом</p>
+      <p>Телефон: +7 900 000 00 00</p>
+      <p>Email: school10@mail.ru</p>
+    </div>
+
+    <!-- ФУТЕР -->
+    <div id="footer">
+      <p>© Школа №10</p>
+      <p>Все права защищены</p>
+      <p>Официальный сайт</p>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
